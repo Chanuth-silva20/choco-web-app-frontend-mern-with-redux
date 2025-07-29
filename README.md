@@ -2,11 +2,6 @@
 
 A full-featured e-commerce web application for chocolate products built with the MERN stack (MongoDB, Express.js, React.js, Node.js) and Redux for state management. This frontend application provides a complete shopping experience for customers and a comprehensive admin panel for store management.
 
-[![React](https://img.shields.io/badge/React-17.0.2-blue.svg)](https://reactjs.org/)
-[![Redux](https://img.shields.io/badge/Redux-4.1.2-purple.svg)](https://redux.js.org/)
-[![Material-UI](https://img.shields.io/badge/Material--UI-4.12.3-blue.svg)](https://mui.com/)
-[![Docker](https://img.shields.io/badge/Docker-Supported-blue.svg)](https://www.docker.com/)
-
 ## 🚀 Features
 
 ### 🛒 Customer Features
@@ -31,16 +26,14 @@ A full-featured e-commerce web application for chocolate products built with the
 ## 🛠️ Tech Stack
 
 ### Frontend Technologies
-| Technology | Version | Purpose |
-|------------|---------|---------|
-| **React.js** | 17.0.2 | UI Library |
-| **Redux** | 4.1.2 | State Management |
-| **React Router** | 5.2.0 | Navigation |
-| **Material-UI** | 4.12.3 | Component Library |
-| **Axios** | 0.21.4 | API Communication |
-| **React Toastify** | 8.2.0 | Notifications |
-| **Stripe** | 1.7.0 | Payment Processing |
-| **React Helmet** | 6.1.0 | SEO Management |
+ - **React.js** - UI Library
+ - **Redux** - State Management
+ - **React Router** - Navigation
+ - **Material-UI** - Component Library
+ - **Axios** - API Communication
+ - **React Toastify** - Notifications
+ - **Stripe** - Payment Processing
+ - **React Helmet** - SEO Management
 
 ### Backend Integration
 - **Node.js** - Runtime environment
@@ -83,7 +76,7 @@ src/
 ## 🚀 Getting Started
 
 ### Prerequisites
-- **Node.js** (v14 or higher)
+- **Node.js** 
 - **npm** or **yarn**
 - **Backend server** running (separate repository)
 
@@ -275,20 +268,6 @@ We welcome contributions! Please follow these steps:
 - **Discussions**: [GitHub Discussions](https://github.com/Chanuth-silva10/choco-web-app-frontend-mern-with-redux/discussions)
 - **Email**: chanuthsilva10@gmail.com
 
-## 🎯 Future Enhancements
-
-- [ ] **Multi-language Support** - i18n implementation
-- [ ] **Dark Mode Theme** - Toggle between light/dark themes
-- [ ] **Advanced Search** - Filtering and sorting options
-- [ ] **Social Login** - Google, Facebook authentication
-- [ ] **Push Notifications** - Order status updates
-- [ ] **Offline Support** - PWA capabilities
-- [ ] **Analytics Integration** - Google Analytics
-- [ ] **Chat Support** - Customer service chat
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
