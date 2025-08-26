@@ -250,33 +250,6 @@ We welcome contributions! Please follow these steps:
    - Clear node_modules and reinstall
    - Check Node.js version compatibility
 
-## 🚀 Deployment
-
-### Netlify Deployment
-1. Build the project: `npm run build`
-2. Deploy the `build` folder to Netlify
-3. Add `_redirects` file for SPA routing
-
-### Vercel Deployment
-1. Connect GitHub repository
-2. Configure build settings
-3. Set environment variables
-
-## 📞 Support & Contact
-
-- **Issues**: [GitHub Issues](https://github.com/Chanuth-silva10/choco-web-app-frontend-mern-with-redux/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Chanuth-silva10/choco-web-app-frontend-mern-with-redux/discussions)
-- **Email**: chanuthsilva10@gmail.com
-
-
-## 🙏 Acknowledgments
-
-- **Material-UI Team** - For the excellent component library
-- **Stripe** - For secure payment processing
-- **React Community** - For comprehensive documentation
-- **Redux Team** - For predictable state management
-- **Open Source Contributors** - For inspiration and code examples
-
 ---
 
 # 🖼️ Screenshots
@@ -361,4 +334,5 @@ We welcome contributions! Please follow these steps:
 **Built with ❤️ by [Chanuth Silva](https://github.com/Chanuth-silva10)**
 
 *Happy Coding! 🍫*
+
 
